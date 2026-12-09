@@ -79,6 +79,10 @@ Nothing is licensed until you approve it. In Claude, that takes two steps:
    the video, and approve it on gridbank.io. The download is only taken from your plan
    after you approve.
 
+Search results also show each video in a player with a **Download** button. A video you
+have already licensed downloads straight away. For any other video the button opens the
+same approval page on gridbank.io, and a second click after you approve downloads it.
+
 If you close the link without approving, nothing is licensed and nothing is charged. A
 video your account already holds is never charged again.
 
