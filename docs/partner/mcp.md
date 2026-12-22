@@ -85,9 +85,14 @@ The video is licensed straight away and one download is taken from your plan. A 
 your account already holds is never charged again.
 
 Search results also show each video in a player with a **Download** button. A video you
-have already licensed downloads straight away. For any other video the card asks **Use 1
-download to license this video?** Choose **Confirm** to license and download it, or
-**Cancel** to leave it as it is. Nothing is licensed or charged until you confirm.
+have already licensed downloads straight away. For any other video, if your connection
+allows licensing, the card asks **Use 1 download to license this video?** Choose
+**Confirm** to license and download it, or **Cancel** to leave it as it is. Nothing is
+licensed or charged until you confirm.
+
+If your connection is read-only, the card shows a message instead and has no **Confirm**
+button. To license videos, revoke the connection, connect again and tick **Also allow
+licensing videos** (see [Revoke access](#revoke-access)).
 
 ## Limits
 
