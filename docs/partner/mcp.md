@@ -46,8 +46,9 @@ How you add a server differs between clients, so follow your client's documentat
 Everything else on this page works the same way, with one difference:
 
 - **Asking before licensing.** Claude asks for your permission before it licenses a
-  video. Other clients may not. That doesn't change what you pay: no licence is taken
-  until you approve it on gridbank.io, whatever client you use.
+  video. Other clients, and auto-accept modes such as Claude Code's, may not ask. Either
+  way, a licence is only taken when the assistant calls the licensing tool, and each one
+  uses one download from your plan.
 
 ## What Claude can do
 
@@ -70,17 +71,28 @@ preview, not a licence. See [What you can see](index.md#what-you-can-see).
 
 ## How licensing is confirmed
 
-Nothing is licensed until you approve it. In Claude, that takes two steps:
+Licensing happens when you ask for it. There is no separate approval on gridbank.io:
+asking the assistant to license a video is the approval.
 
-1. **Claude asks you first.** Licensing is marked as an action that spends something, so
+1. **You ask.** Name the video you want, for example *License the second video from that
+   search.* The assistant should only license a video you named.
+2. **Claude asks you first.** Licensing is marked as an action that spends something, so
    Claude asks for your permission before it calls the licensing tool. Check the video
-   it names before you allow it.
-2. **You approve on gridbank.io.** This step applies in every client. Claude replies with an approval link. Open it, check
-   the video, and approve it on gridbank.io. The download is only taken from your plan
-   after you approve.
+   it names before you allow it. Some clients and auto-accept modes skip this prompt, so
+   only turn those on if you are happy for the assistant to license what you ask for.
 
-If you close the link without approving, nothing is licensed and nothing is charged. A
-video your account already holds is never charged again.
+The video is licensed straight away and one download is taken from your plan. A video
+your account already holds is never charged again.
+
+Search results also show each video in a player with a **Download** button. A video you
+have already licensed downloads straight away. For any other video, if your connection
+allows licensing, the card asks **Use 1 download to license this video?** Choose
+**Confirm** to license and download it, or **Cancel** to leave it as it is. Nothing is
+licensed or charged until you confirm.
+
+If your connection is read-only, the card shows a message instead and has no **Confirm**
+button. To license videos, revoke the connection, connect again and tick **Also allow
+licensing videos** (see [Revoke access](#revoke-access)).
 
 ## Limits
 
@@ -118,7 +130,6 @@ gridbank.io too if you want the access ended on GridBank's side.
 | `partner_access_revoked` | GridBank withdrew your Partner API access | Contact us. Reconnecting will not help |
 | `video_not_licensed` | The video is a search preview, not a licence | Ask Claude to license it first |
 | Licensing refused for read-only access | The connection only has read-only access | Revoke the connection, connect again and tick **Also allow licensing videos** |
-| Licence still pending | The approval link was not approved | Open the link and approve on gridbank.io |
 | `no_downloads_remaining` | This period's allowance is used up | Wait for the next period or change your plan |
 | `subscription_paused`, `subscription_expired`, `no_subscription` | The subscription cannot license right now | Check your billing on gridbank.io |
 | `plan_excludes_content` | The video is above your plan's content tier | Pick another video or upgrade |
